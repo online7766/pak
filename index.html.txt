@@ -1,0 +1,13 @@
+{
+ "type": "service_account",
+ "project_id": "paknoukri",
+ "private_key_id": "0ab26ac793c671761b2014c50ec35de5c24694c1",
+ "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCpTwa+IQ9H3VuK\nIvm21vdqASlyhZTtqAql3CaWfeQnumxWqfA1j7j6J5YPlmiqX3CPgX2MnMMTlUJM\nFBcu3OCheG9pi4Gct/INN55SSzTW2RUa6N3lj17I6i5Fav7qUry+1GIufAUVLIhZ\nLeV1HjmyJfAVZkU/7NwEF7ZD1euigr8rGi1f4XJibg0FiM9z+7Ctli0PBS/zMMIX\n6UNyJLskLm2+d+mM0mn7RdOvLJtwSbeUuSVsEDh1sdxgNbKJX1S99GOPxJagEMCm\nzUhWc2X6U/znlT7GG6yprjkBLYaGwvaqeM3GYlacr3Z5O+vHBkP4fQPjgKHmxpZ9\nMM5FXEp/AgMBAAECggEADzS3yE+zzaKF3Cwz/UXlRrIABPcWXxneivLwzEdWPHMz\n07zDhCv6Uw1HHvNFRzf3JgxdOEnEA3g+UhLj2iOgUSA98V7EL00eAi3inEWA42Lv\n0FDlzP5JZwYRTc7EQktYBFOS1dXxpusu+8NxfklOqT9bBrD+uzUMtZljl0gZN6kc\ny05R5siBe0PpLr1E+VgDFR3YqjewLHdkjBiLEyWry/5p4Uuhv5RAzhvlyYHALiad\nLnOQdxDcr0tSTo1goRTOUPxf2FgV0bxC5PlSaWXEqj2y1gsbjDcFHUV/lDxsrXiB\nEq/o7S48jAf+DmAHXuNPg11/Da0jT4CIHPCM2w46QQKBgQDsak3bfMiyYpNnsz+a\nO2+CDaypwZfJPYEjGlDvQy9xE+H9rmvQ6V5rxfzmSSDzsu5ZioC6K3N+3GFzqfSK\nsuGhF/2RR4z0kLKxOSXzSYnwpcSFqwkicpjFDWqGzPFl8v/46NOMi8GW89P5v2xS\nn0CNwmmT3nVvUWqRnS/f4aTDEQKBgQC3VZU0hloQpT20FK4fy69kmAsDFQuGXazL\nHWJu/RUsEWuVkPtZeji9IHbyjoOfZK79cGWGXVjMuqEmQpOnbSzq+wGolaNQj9ej\nr5RlX13uEQsc9MlHlndHG8Jl14Hv9N+sSSCH5rkHld72fYagxS/9xXjYWhuYVEz8\nuKg23bYUjwKBgHjChCqNPub/u1PJF7/shDTmT0AXBzVgGUqY8qaEpwMXqOQv6Bq6\nWeSrKVdoG1DgISfTu5VdBI3UfGLceXEvllj3LCq9ZZ63Gs+z5VK0SaWGxy+QAgZ6\nitZ81+ErZlMxINc/9m9gI+67dZeo0+gQOKUwnUVO6KWH7OucYwv08nhBAoGAfm6a\n8xokSo5qOyJ34p2JW4ovLfT5ebRoUbr2AyytyTJKS18st8w+DM+yuBvoUagRtd4p\nZbxCXQ3nzIblZPU5oONxhV2MvyYzxEJ1yGM4V9GRJGr71E7D+1n9elZg2aa6Cgp0\nUMSgncaReNOgYIccTZo9eJbLqQWaAj8mYpAL3akCgYBQcaECRtjXJpjp09vpzroQ\nahiw8hD+EWDBVnxRENJiVayoeIGEbEV/jCEQDFs/K2ahKWssbwQHoQ8ghUqg0CuZ\nN9L0DnjElx+qJlqIPbz3RYF+4vM2acU8FLlmC9d9WnMqSFZZG3vZ0UbOpE8HYYst\nTy5JmXcBB7Cfxh5lM6GPVQ==\n-----END PRIVATE KEY-----\n",
+ "client_email": "indexing@paknoukri.iam.gserviceaccount.com",
+ "client_id": "111596210062872372585",
+ "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+ "token_uri": "https://oauth2.googleapis.com/token",
+ "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+ "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/indexingpaknoukri.iam.gserviceaccount.com",
+ "universe_domain": "googleapis.com"
+}
